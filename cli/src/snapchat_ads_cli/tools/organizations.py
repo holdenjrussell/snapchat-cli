@@ -122,5 +122,5 @@ def revoke_member(
             account_label,
             details="DELETE is irreversible.",
         )
-    body, _ = client.delete(f"organizations/{org_id}/members/{member_id}")
+    body, _ = client.delete(f"members/{member_id}")
     return body
